@@ -1,0 +1,27 @@
+{
+  "name": "playwright-sso-tests",
+  "version": "1.0.0",
+  "description": "Playwright automated testing for SSO (Single Sign-On)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "install:browsers": "playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "sso",
+    "automation",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.11.0",
+    "dotenv": "^16.4.1"
+  }
+}
+
